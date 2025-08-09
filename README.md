@@ -1,21 +1,18 @@
-# Empty Encore TS Template
+# Encore TS
 
 ## Developing locally
 
-When you have [installed Encore](https://encore.dev/docs/ts/install), you can create a new Encore application and clone this example with this command.
+### Install Encore
+visit (https://encore.dev/docs/ts/install)
 
-```bash
-encore app create my-app-name --example=ts/empty
-```
-
-## Running locally
+### Running locally
 ```bash
 encore run
 ```
 
 While `encore run` is running, open <http://localhost:9400/> to view Encore's [local developer dashboard](https://encore.dev/docs/ts/observability/dev-dash).
 
-## Deployment
+## Deployment (using Encore Cloud)
 
 Deploy your application to a staging environment in Encore's free development cloud:
 
